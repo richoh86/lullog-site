@@ -6,7 +6,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://richoh86.github.io/lullog-site/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://richoh86.github.io/lullog-site/ko/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://richoh86.github.io/lullog-site/"/>
-    <lastmod>2026-10-24</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -15,7 +15,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://richoh86.github.io/lullog-site/support.html"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://richoh86.github.io/lullog-site/ko/support.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://richoh86.github.io/lullog-site/support.html"/>
-    <lastmod>2026-10-24</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -35,6 +35,15 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://richoh86.github.io/lullog-site/guides/move-records.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://richoh86.github.io/lullog-site/guides/move-records.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://richoh86.github.io/lullog-site/ko/guides/girok-omgigi.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://richoh86.github.io/lullog-site/guides/move-records.html"/>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://richoh86.github.io/lullog-site/ko/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://richoh86.github.io/lullog-site/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://richoh86.github.io/lullog-site/ko/"/>
@@ -48,7 +57,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://richoh86.github.io/lullog-site/support.html"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://richoh86.github.io/lullog-site/ko/support.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://richoh86.github.io/lullog-site/support.html"/>
-    <lastmod>2026-10-24</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -63,7 +72,7 @@
   </url>
   <url>
     <loc>https://richoh86.github.io/lullog-site/ko/guides/</loc>
-    <lastmod>2026-10-16</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -94,6 +103,15 @@
   <url>
     <loc>https://richoh86.github.io/lullog-site/ko/guides/gijeogwi-hoetsu.html</loc>
     <lastmod>2026-10-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://richoh86.github.io/lullog-site/ko/guides/girok-omgigi.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://richoh86.github.io/lullog-site/guides/move-records.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://richoh86.github.io/lullog-site/ko/guides/girok-omgigi.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://richoh86.github.io/lullog-site/guides/move-records.html"/>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
