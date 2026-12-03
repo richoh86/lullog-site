@@ -43,7 +43,7 @@
 </head>
 <body>
 <h1>Privacy Policy</h1>
-<p class="sub">Lullog: Baby Feeding Tracker · Last updated 12 November 2026</p>
+<p class="sub">Lullog: Baby Feeding Tracker · Last updated 1 December 2026</p>
 <p style="color:var(--dim);font-size:.9rem;margin:0 0 1.25rem"><a href="ko/privacy.html" hreflang="ko" lang="ko">한국어</a></p>
 <p class="lede"><strong>Lullog keeps your baby's log on your phone.</strong> Your log leaves the device only if you turn on sharing. There are no accounts, no ads, no tracking, and no third-party SDKs. The only other things the app sends are a few anonymous usage counts, which you can turn off in Settings, and, only if you turn it on, text for writing help.</p>
 
@@ -98,6 +98,14 @@
   <li><strong>Turning it off:</strong> turn off a feature's switch in Settings → <em>Writing help</em>. Lullog stops sending for that feature right away.</li>
 </ul>
 
+<h2>Childcare benefits list (Korea only, from version 1.7)</h2>
+<p>From version 1.7, Lullog shows a list of public childcare benefits (<span lang="ko">육아 혜택 모음</span>) only to people who use the app in Korean on the Korea App Store. Whether the list appears is decided on your iPhone from the app's language and the App Store country (storefront); your location is not used. Everyone else does not see the list, and the app makes no request for it.</p>
+<ul>
+  <li><strong>What is requested:</strong> to show the list, the app fetches the benefit cards, which are public policy information, from Lullog's own relay server (the one described under sharing below). The request asks only for the Korean-language list for Korea. It carries no account, no device or install identifier, no information about your baby or family, no location and no date of birth.</li>
+  <li><strong>What is kept:</strong> Lullog's server does not store or log anything from these requests. The list is cached on your iPhone, and the region you choose (<span lang="ko">전국</span> or <span lang="ko">서울</span>) is stored only on your iPhone.</li>
+  <li><strong>Official links:</strong> Lullog does not decide whether you are eligible and does not apply for anything on your behalf. Tapping an official link opens the government or agency website in your browser, and that website's own privacy policy applies.</li>
+</ul>
+
 <h2>Photos and voice</h2>
 <ul>
   <li><strong>Photos:</strong> you can attach a photo to a feed or diaper entry, or add a baby photo as its own moment with a caption. Photos and captions are stored only on your iPhone, in Lullog's private storage (an App Group container that only Lullog and its own extensions can read). They are never uploaded, never synced, never part of a share link, and not included in the CSV export, even when sharing is on. They are included in a ZIP backup only when you create one yourself (see below).</li>
@@ -108,7 +116,7 @@
 </ul>
 
 <h2>Sharing with caregivers (optional, off by default)</h2>
-<p>Lullog can create a private web link so a partner, grandparent, or sitter can see and add entries from any browser without installing anything. This only happens after you tap <strong>Connect to sync</strong> in Settings → Share with caregivers. Until then your log is not synced anywhere; the only network requests are the anonymous usage counts described above, if you leave them on, and writing help, only if you turn it on.</p>
+<p>Lullog can create a private web link so a partner, grandparent, or sitter can see and add entries from any browser without installing anything. This only happens after you tap <strong>Connect to sync</strong> in Settings → Share with caregivers. Until then your log is not synced anywhere; the only network requests are the anonymous usage counts described above, if you leave them on, writing help, only if you turn it on, and, in Korean on the Korea App Store, the childcare benefits list described above.</p>
 <p>When sharing is on:</p>
 <ul>
   <li>Your baby's name, date of birth, feeding style, and the log entries are sent to and stored on our relay server, hosted on Cloudflare Workers and Cloudflare D1.</li>
