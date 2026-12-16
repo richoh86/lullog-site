@@ -48,7 +48,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://richoh86.github.io/lullog-site/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://richoh86.github.io/lullog-site/ko/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://richoh86.github.io/lullog-site/"/>
-    <lastmod>2026-10-24</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -72,13 +72,13 @@
   </url>
   <url>
     <loc>https://richoh86.github.io/lullog-site/ko/guides/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://richoh86.github.io/lullog-site/ko/guides/suyu-teom.html</loc>
-    <lastmod>2026-10-16</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -126,5 +126,29 @@
     <lastmod>2026-10-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://richoh86.github.io/lullog-site/ko/guides/suyu-teom-seneun-beop.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://richoh86.github.io/lullog-site/ko/guides/bamsuyu-suyuteom.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://richoh86.github.io/lullog-site/ko/guides/honhap-suyu-suyuteom.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://richoh86.github.io/lullog-site/ko/guides/suyu-teom-neulligi.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
 </urlset>
