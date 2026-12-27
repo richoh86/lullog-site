@@ -43,7 +43,7 @@
 </head>
 <body>
 <h1>Privacy Policy</h1>
-<p class="sub">Lullog: Baby Feeding Tracker · Last updated 1 December 2026</p>
+<p class="sub">Lullog: Baby Feeding Tracker · Last updated 23 December 2026</p>
 <p style="color:var(--dim);font-size:.9rem;margin:0 0 1.25rem"><a href="ko/privacy.html" hreflang="ko" lang="ko">한국어</a></p>
 <p class="lede"><strong>Lullog keeps your baby's log on your phone.</strong> Your log leaves the device only if you turn on sharing. There are no accounts, no ads, no tracking, and no third-party SDKs. The only other things the app sends are a few anonymous usage counts, which you can turn off in Settings, and, only if you turn it on, text for writing help.</p>
 
@@ -126,6 +126,15 @@
   <li>If you use the shared supply list, its items are sent to and stored on the same relay so every link can show them.</li>
   <li>You can revoke any link at any time. <strong>Stop sharing</strong> revokes every link and stops all syncing; your log stays on your phone.</li>
 </ul>
+<p>From version 2.2, you can also invite someone to share the feed, sleep and diaper log and the supply list in the Lullog app itself, with an invite code. Joining with a code turns on syncing for that shared baby. When you use an invite code:</p>
+<ul>
+  <li><strong>Names and device identifiers:</strong> the relay stores the display name each person types and the device identifier of each person's iPhone (Apple's identifier for vendor), so everyone can see who logged an entry.</li>
+  <li><strong>Codes and access tokens:</strong> an invite code is stored only as a one-way hash with its expiry time. It is valid for 24 hours and works once. The access tokens of people who join are stored only as hashes.</li>
+  <li><strong>Wrong codes:</strong> to block guessing, the relay counts wrong-code attempts per network address. The address is stored only as a hash, and these counts are kept for about 2 days.</li>
+  <li><strong>Leaving and removal:</strong> a person's name and device identifier are deleted from the list of people when they leave, when the owner removes them, or when the owner deletes the baby's data from the server. Entries they logged stay in the shared log with the per-device identifier described above until the baby's data is deleted from the server.</li>
+  <li><strong>Not shared this way:</strong> care records, photos, growth entries and the Diary.</li>
+</ul>
+<p>If you do not use invite codes, none of this additional information is collected.</p>
 <p>The relay stores only what is needed to show the log to the people you invited. We do not read, sell, or use it for anything else.</p>
 
 <h2>Supply list, growth entries, reports and backups</h2>
@@ -153,6 +162,7 @@
 <ul>
   <li><strong>On your phone:</strong> Settings → Delete all data removes every entry, every photo and caption, growth entries, supply list items, your baby's details, and all settings. Deleting the app does the same.</li>
   <li><strong>On the relay:</strong> Settings → Share with caregivers → Stop sharing → <em>Stop sharing and delete from server</em> permanently deletes the shared copy of your log, the shared supply list, every link, and your baby's details from our server, immediately. Settings → Delete all data does the same before erasing your phone. If you no longer have the app, email us with the share link and we will delete it within 30 days.</li>
+  <li><strong>Invite codes:</strong> leaving a shared log, or being removed by its owner, deletes that person's name and device identifier from the list of people on our server. Deleting the baby's data from the server, as described above, deletes them for everyone.</li>
   <li><strong>Usage counts:</strong> turning off Settings → <em>Share anonymous usage stats</em> stops sending and deletes any counts still waiting on your phone. Raw events already on the server are removed within 30 days; after that only totals with no install ID remain.</li>
   <li><strong>Writing help:</strong> turning off the switches in Settings → <em>Writing help</em> stops sending. Lullog's server does not store the text or the wording, so there is nothing of it to delete; the daily counters are deleted automatically after 7 days.</li>
 </ul>
