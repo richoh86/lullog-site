@@ -171,3 +171,8 @@ html[lang="ko"] body { word-break: keep-all; overflow-wrap: anywhere; }
 .plus-shots img { width: 100%; height: auto; border-radius: 18px; box-shadow: 0 10px 30px rgba(0,0,0,.18); display: block; }
 .plus-shots figcaption { text-align: center; color: var(--dim); font-size: .85rem; margin-top: .45rem; }
 @media (max-width: 720px) { .plus-shots { grid-template-columns: repeat(3, 1fr); gap: .5rem; } .plus-shots img { border-radius: 12px; } }
+
+/* ---------- Handover image (2.4), added 2026-12-27 ---------- */
+.handover-shot { margin: 0 auto; width: min(320px, 100%); }
+.handover-shot img { display: block; width: 100%; height: auto; border-radius: 20px;
+  border: 1px solid var(--line); box-sizing: border-box; box-shadow: 0 10px 30px rgba(0,0,0,.18); }
