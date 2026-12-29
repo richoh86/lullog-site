@@ -32,7 +32,7 @@ th { background: var(--card); font-weight: 600; }
 .calc input, .calc select { width: 100%; box-sizing: border-box; padding: .55rem .6rem; font-size: 1rem;
   border: 1px solid var(--line); border-radius: .45rem; background: var(--bg); color: var(--ink); }
 .calc button { margin-top: 1rem; padding: .6rem 1.1rem; font-size: 1rem; border: 0; border-radius: .45rem;
-  background: var(--accent); color: #fff; cursor: pointer; }
+  background: var(--accent); color: var(--bg); cursor: pointer; }
 .result { margin-top: 1.4rem; }
 .disclaim { border-left: 3px solid var(--line); padding: .2rem 0 .2rem .9rem; color: var(--dim);
   font-size: .92rem; margin: 1.6rem 0; }
