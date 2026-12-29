@@ -43,7 +43,7 @@
 </head>
 <body>
 <h1>Privacy Policy</h1>
-<p class="sub">Lullog: Baby Feeding Tracker · Last updated 27 December 2026</p>
+<p class="sub">Lullog: Baby Feeding Tracker · Last updated 29 December 2026</p>
 <p style="color:var(--dim);font-size:.9rem;margin:0 0 1.25rem"><a href="ko/privacy.html" hreflang="ko" lang="ko">한국어</a></p>
 <p class="lede"><strong>Lullog keeps your baby's log on your phone.</strong> Your log leaves the device only if you turn on sharing. There are no accounts, no ads, no tracking, and no third-party SDKs. The only other things the app sends are a few anonymous usage counts, which you can turn off in Settings, and, only if you turn it on, text for writing help.</p>
 
@@ -56,25 +56,33 @@
 <p>This data is stored in the app's own container on your iPhone and is included in your normal iPhone backups. It is not written to iCloud by the app, and the app does not use HealthKit.</p>
 
 <h2>Anonymous usage counts (on by default, can be turned off)</h2>
-<p>From version 1.3.1, Lullog sends a few tiny counters to our own relay server, the same Cloudflare Workers and Cloudflare D1 server described under sharing below. We use them only to learn whether new parents manage to save a first entry and come back the next day, so we can improve the app. There is no third-party analytics SDK, no ads and no tracking. The counts are not linked to any account, to your sharing links, or to your baby.</p>
+<p>From version 1.3.1, Lullog sends a few tiny counters to our own relay server, the same Cloudflare Workers and Cloudflare D1 server described under sharing below. We use them only to learn whether new parents manage to save a first entry and come back the next day, how the purchase screen is used (from version 1.5.3) and which parts of the app are used (from version 2.5), so we can improve the app. There is no third-party analytics SDK, no ads and no tracking. The counts are not linked to any account, to your sharing links, or to your baby.</p>
 <p>The app sends only these events:</p>
 <ul>
   <li>That usage counts started on this install, and whether it looked like a fresh install or an existing one.</li>
   <li>That the first entry was saved, and only whether that happened within 24 hours of starting.</li>
   <li>Which calendar days (Korea time) the app was opened, and on which days at least one entry was saved.</li>
+  <li>From version 1.5.3: that the purchase screen was shown, a free trial was started or a purchase was completed, with only where in the app the screen was opened, which product it was about, and whether a trial or launch offer was available. Never prices, receipts or payment details.</li>
+</ul>
+<p>From version 2.5, the app also sends the counts below. Each one is sent at most once a day, as a yes/no flag or, for the first entry, a broad category. They are tied only to the random install ID described below, which is not linked to you or your baby.</p>
+<ul>
+  <li><strong>First entry:</strong> what kind it was (feed, sleep or diaper) and roughly how long after first opening the app it was saved, as a range such as "within 10 minutes", never the exact time.</li>
+  <li><strong>First-run steps:</strong> which steps of the first-run screens were reached.</li>
+  <li><strong>Features used that day:</strong> only whether a feature was used, for example handover, calendar, growth moments, sharing or invite codes, voice, widget or watch logging, summary, night mode, care records, import, diary note or photo. Never what you entered, wrote, said or shared with it.</li>
 </ul>
 <p>Each event carries only:</p>
 <ul>
   <li>A random install ID made only for this purpose. It is not your device ID, and a new one is made if you turn usage counts off and on again.</li>
   <li>The app version and build number.</li>
   <li>Calendar dates.</li>
+  <li>The yes/no flag, range or category described above, where an event has one.</li>
 </ul>
-<p>Usage counts never include your baby's name, birthday or age, the contents, times, amounts, counts or notes of any entry, photos, contact details, sharing tokens or links, purchase receipts, your location, or advertising identifiers. Lullog does not use the IDFA.</p>
+<p>Usage counts never include names, your baby's birthday or age, the contents, times, amounts, counts or notes of any entry (apart from the kind of the first entry, as described above), photos, device identifiers, contact details, sharing tokens or links, purchase receipts, your location, or advertising identifiers. Lullog does not use the IDFA.</p>
 <ul>
   <li>The server does not store IP addresses or user-agents with these events.</li>
   <li>Raw events are deleted after 30 days. After that we keep only totals, with no install ID.</li>
   <li>We do not sell or share them, and we do not use them for ads.</li>
-  <li><strong>Turning it off:</strong> Settings → <em>Share anonymous usage stats</em>. You can turn it off at any time. Lullog then stops sending and deletes any counts still waiting on your phone.</li>
+  <li><strong>Turning it off:</strong> Settings → <em>Share anonymous usage stats</em>. You can turn it off at any time. This one switch stops all of them, including the counts added in version 2.5. Lullog then stops sending and deletes any counts still waiting on your phone.</li>
 </ul>
 
 <h2>Writing help (on this iPhone first, cloud only if you turn it on)</h2>
@@ -116,7 +124,7 @@
 </ul>
 
 <h2>Sharing with caregivers (optional, off by default)</h2>
-<p>Lullog can create a private web link so a partner, grandparent, or sitter can see and add entries from any browser without installing anything. This only happens after you tap <strong>Connect to sync</strong> in Settings → Share with caregivers. Until then your log is not synced anywhere; the only network requests are the anonymous usage counts described above, if you leave them on, writing help, only if you turn it on, and, in Korean on the Korea App Store, the childcare benefits list described above.</p>
+<p>Lullog can create a private web link so anyone who helps care for your baby can see and add entries from any browser without installing anything. This only happens after you tap <strong>Connect to sync</strong> in Settings → Share with caregivers. Until then your log is not synced anywhere; the only network requests are the anonymous usage counts described above, if you leave them on, writing help, only if you turn it on, and, in Korean on the Korea App Store, the childcare benefits list described above.</p>
 <p>When sharing is on:</p>
 <ul>
   <li>Your baby's name, date of birth, feeding style, and the log entries are sent to and stored on our relay server, hosted on Cloudflare Workers and Cloudflare D1.</li>
